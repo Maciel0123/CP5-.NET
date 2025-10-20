@@ -1,11 +1,11 @@
 # 🧠 SafeScribe API — Gestão Segura de Notas e Documentos Sensíveis
 
-API RESTful desenvolvida em .NET 8 para garantir segurança, autenticação e controle de acesso a documentos corporativos da startup **SafeScribe**.
+API RESTful desenvolvida em .NET 9 para garantir segurança, autenticação e controle de acesso a documentos corporativos da startup **SafeScribe**.
 
 ---
 
 ## ⚙️ Tecnologias Utilizadas
-- **.NET 8.0**
+- **.NET 9.0**
 - **ASP.NET Core Web API**
 - **JWT (JSON Web Tokens)** — Autenticação segura com `Microsoft.AspNetCore.Authentication.JwtBearer`
 - **Swagger (Swashbuckle.AspNetCore)** — Documentação e testes da API
@@ -56,8 +56,9 @@ dotnet restore
 dotnet run
 ```
 
-```bash
 Acesse no navegador:
+
+```bash
 👉 https://localhost:5157/swagger
 ```
 
@@ -78,5 +79,5 @@ Defina no appsettings.json:
 
 - Henrique Maciel RM556480
 - Gabriela Moguinho Gonçalves RM556143
-- Mariana Christina Fernades Rodrigues RM554773
+- Mariana Christina Fernandes Rodrigues RM554773
  
