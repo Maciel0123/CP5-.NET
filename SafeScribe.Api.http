@@ -1,0 +1,49 @@
+### Login - admin
+POST https://localhost:7134/api/auth/login
+Content-Type: application/json
+
+{
+  "username": "admin",
+  "password": "Admin@123"
+}
+
+### Login - editor
+POST https://localhost:7134/api/auth/login
+Content-Type: application/json
+
+{
+  "username": "editor",
+  "password": "Editor@123"
+}
+
+### Login - viewer
+POST https://localhost:7134/api/auth/login
+Content-Type: application/json
+
+{
+  "username": "viewer",
+  "password": "Viewer@123"
+}
+
+### Me (troque o token)
+GET https://localhost:7134/api/auth/me
+Authorization: Bearer {{access_token}}
+
+### List notes
+GET https://localhost:7134/api/notes
+Authorization: Bearer {{access_token}}
+
+### Create note (Editor/Admin)
+POST https://localhost:7134/api/notes
+Content-Type: application/json
+Authorization: Bearer {{access_token}}
+
+{
+  "id": "00000000-0000-0000-0000-000000000000",
+  "title": "Nova Nota",
+  "content": "Conteúdo sensível"
+}
+
+### Delete note (Admin)
+DELETE https://localhost:7134/api/notes/{{note_id}}
+Authorization: Bearer {{access_token}}
